@@ -13,7 +13,12 @@ const UrlSchema=new mongoose.Schema({
 
     Clicks:{
         type: Number,
-       
+       default: 0,
+    },
+
+    lastAccess:{
+        type: Date,
+        default: null,
     }
 
 
